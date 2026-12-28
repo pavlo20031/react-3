@@ -1,0 +1,30 @@
+.item{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 10px 20px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+.avatar{
+    width: 48px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.name{
+    font-size: 36px;
+    font-weight: 400;
+    color: #000000;
+}
+.status{
+     width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+    border-radius: 50%;
+}
+.online{
+        background-color: #4caf50;
+}
+.offline{
+        background-color: #ff0000;
+}

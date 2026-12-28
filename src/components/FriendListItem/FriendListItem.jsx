@@ -1,11 +1,10 @@
+import style from "./FriendListItem.module.css";
 const FriendListItem = ({ item }) => {
   return (
-    <li className="item">
-      <span className="status">
-        {item.isOnline ? "В мережі" : "Не в мережі"}
-      </span>
-      <img className="avatar" src={item.avatar} alt="User avatar" width="48" />
-      <p className="name">{item.name}</p>
+    <li className={style.item}>
+      <span className={`${style.status} ${item.isOnline ? style.online : style.offline}`}></span>
+      <img className={style.avatar} src={item.avatar} alt="User avatar" />
+      <p className={style.name}>{item.name}</p>
     </li>
   );
 };
